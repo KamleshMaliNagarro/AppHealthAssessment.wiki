@@ -4,10 +4,8 @@
 ## Scope and Focus area
 Assess application health from viewpoints of various industry standard biomarkers like 
 * Modularity, maintainability, reusability, availability, reliability, extensibility and performance
-* Following design principles and design patterns, 
-* Amount of code duplications and code fragmentation, 
-* Following Test Driven Development (TDD), 
-* Secure coding practices etc.
+* Assessment on usage of design principle, design patterns, Test Driven Development (TDD), secure coding practices etc.
+* Findings on amount of code complexity, code duplications and code fragmentation.
 
 ## Out of scope
 1. Current integration architecture and designs.
