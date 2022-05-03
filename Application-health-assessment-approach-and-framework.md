@@ -55,7 +55,7 @@ Assess application health from viewpoints of various industry standard biomarker
 >  ![](https://github.com/KamleshMaliNagarro/AppHealthAssessment/blob/main/Assessment%20Score.png)
 
  2. Detailed report on the vulnerabilities found with possible fixes.
- 3. Recommend immediate areas for addressiing stability, maintainability, performance etc.
+ 3. Recommend immediate areas for addressing stability, maintainability, performance etc.
  4. Gap analysis report - Recommendations on approach for tech stack and infrastructure upgrades to meet technical and deployment requirements.
 
 
