@@ -36,7 +36,7 @@ Assess application health from viewpoints of various industry standard biomarker
 
 ### Recommendations and Next steps
 1. Executive summary with metrics from Application health assessment findings.
-![](https://github.com/KamleshMaliNagarro/AppHealthAssessment/blob/main/Application%20Health%20%20Metrics.png)
+![](https://github.com/KamleshMaliNagarro/AppHealthAssessment/blob/main/Assessment%20Score.png
 
 3. Systematic approach for tech stack and infrastructure upgrades to meet technical and deployment requirements.
 
