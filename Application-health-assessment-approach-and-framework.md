@@ -30,13 +30,15 @@ Assess application health from viewpoints of various industry standard biomarker
 
 ### Analysis 
 1. Sessions with Tech SME to peer review the codebase of few usecases, ideally few complex, few medium and few simple use case. 
-2. Review of deployment architecture and scalability designs.2. Validate the findings of peer code review from application health review checklist.
-3. Get/Use tool based automated code review like SonarQube, SourceMeter, CodeSense, CAST etc.
-4. Perform manual code review of latest release/current codebase. (Sampling based)
-5. Document observations that needs to be validated and reported.
+2. Review of deployment architecture and scalability designs.
+3. Validate the findings of peer code review from application health review checklist.
+4. Get/Use tool based automated code review like SonarQube, SourceMeter, CodeSense, CAST etc.
+5. Perform manual code review of latest release/current codebase. (Sampling based)
+6. Document observations that needs to be validated and reported.
 
 ### Recommendations and Next steps
-1. Executive summary with metrics from Application health assessment findings 
-2. Immediate areas for improving stability, maintainability, availability and performance.
+1. Executive summary with metrics from Application health assessment findings.
+
+
 3. Systematic approach for tech stack and infrastructure upgrades to meet technical and deployment requirements.
 
