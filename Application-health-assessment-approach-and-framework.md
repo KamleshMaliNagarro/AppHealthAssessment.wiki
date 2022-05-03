@@ -1,5 +1,5 @@
 ## Objectives
-1. To assess application for improving Stability, Maintainability and Availability through understanding of functional, technical and deployment requirements. 
+1. To assess application health for improving Stability, Maintainability and Availability through guided walkthrough of functional, technical and deployment requirements. 
 
 ## Scope and Focus area
 Assess application health from viewpoints of various industry standard biomarkers like 
